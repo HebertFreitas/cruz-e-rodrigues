@@ -41,7 +41,6 @@ As fotos do escritório e dos advogados vêm do ensaio de Felipe Freitas. Os ori
 
 ## Antes de publicar
 
-- Informar o número da OAB de cada advogado. Hoje aparece o selo "a confirmar".
 - Confirmar os números (+500 processos, +1.200 clientes). São os mesmos do site atual, e o Provimento 205/2021 da OAB só admite dados reais.
 - Revisar com os advogados as especialidades listadas em Áreas de atuação.
 - Os botões genéricos ("Fale conosco") abrem o WhatsApp da área cível. Para mudar o número, edite `WHATS_ESCRITORIO` em `src/main.js`.
