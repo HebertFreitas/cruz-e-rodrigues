@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+
+# originais recebidos do fotógrafo; as cópias usadas pelo script estão em fontes-imagens/
+fontes-imagens/novas/
