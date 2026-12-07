@@ -37,6 +37,8 @@ for w in 1000 1600 2400; do corta $F/sala.jpg sala-$w $w 3:2; done
 
 # áreas de atuação (6:7)
 corta $F/atuacao.webp atuacao-800 800 6:7 east; corta $F/atuacao.webp atuacao-1200 1200 6:7 east
+# versão larga para o celular (a imagem inteira, 16:9)
+corta $F/atuacao.webp atuacao-larga-800 800 16:9; corta $F/atuacao.webp atuacao-larga-1200 1200 16:9
 
 # equipe (4:5, rosto no terço superior)
 for n in marlon-henrique marlon-cruz; do
